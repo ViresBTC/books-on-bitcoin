@@ -1,5 +1,10 @@
 # Books on Bitcoin
 
+[![Release](https://img.shields.io/github/v/release/ViresBTC/books-on-bitcoin?label=release&color=informational)](https://github.com/ViresBTC/books-on-bitcoin/releases/latest)
+[![Docs licence: CC0](https://img.shields.io/badge/docs-CC0%201.0-lightgrey)](LICENSE-TEXTOS)
+[![Code licence: MIT](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/ViresBTC/books-on-bitcoin?color=success)](https://github.com/ViresBTC/books-on-bitcoin/commits/main)
+
 **An open guide to inscribing, finding and preserving books on Bitcoin with the Ordinals protocol.**
 
 Written for two kinds of readers:
@@ -111,7 +116,7 @@ Being honest here is more useful than any slogan:
 
 ## Contributing
 
-Things are missing and doubts are plenty. If you found a technical error, an outdated cost or an explorer that no longer exists, open an issue or a PR. Read [CONTRIBUTING.md](CONTRIBUTING.md).
+Things are missing and doubts are plenty. If you found a technical error, an outdated cost or an explorer that no longer exists, open an issue or a PR. Read [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
 
 ## Licence
 
