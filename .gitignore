@@ -1,0 +1,18 @@
+# Lo que genera preparar_libro.py
+# (los manuscritos y las wallet no van al repositorio)
+inscribir/
+*.pdf
+*.epub
+*.mobi
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Descargas de prueba
+descargas/

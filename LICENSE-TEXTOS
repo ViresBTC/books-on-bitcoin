@@ -1,0 +1,29 @@
+CC0 1.0 Universal — Public Domain Dedication
+============================================
+
+The TEXTS in this repository (README.md, docs/*.md, templates/*.md,
+examples/*) have been dedicated to the public domain through the
+CC0 1.0 Universal dedication.
+
+To view a copy of this dedication, visit:
+  https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Human-readable summary (not the legal text):
+  https://creativecommons.org/publicdomain/zero/1.0/
+
+To the extent possible under law, the person who has associated this work
+with this dedication has waived all copyright and related or neighboring
+rights to the work, worldwide.
+
+The work is offered AS IS, without warranties of any kind, either express or
+implied, including, but not limited to, the warranties of merchantability,
+fitness for a particular purpose and non-infringement.
+
+---
+
+Why: this repository is about knowledge outliving its libraries. Putting the
+texts in the public domain is the legal version of the same idea: anyone can
+copy them, translate them, split them and inscribe them without asking
+anyone's permission.
+
+The CODE (scripts/) uses the MIT license — see LICENSE.

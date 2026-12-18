@@ -1,0 +1,56 @@
+{
+  "title": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+  "author": "Satoshi Nakamoto",
+  "year": "2008",
+  "language": "en",
+  "license": "MIT",
+  "metaprotocol": "book",
+  "source": "bitcoin.pdf",
+  "source_sha256": "b1674191a88ec5cdd733e4240a81803105dc412d6c6708d53ab94fc248f4f553",
+  "source_bytes": 184292,
+  "max_bytes_per_inscription": 8000,
+  "cover": {
+    "file": "00-cover.html",
+    "bytes": 2111,
+    "sha256": "2fb769158507f2565502b3038fcdb7c3d986b2696cf0ceaadb888cf1be07a0f1",
+    "id": null
+  },
+  "chapters": [
+    {
+      "order": 1,
+      "file": "01-bitcoin-a-peer-to-peer-electronic-cash-s.md",
+      "title": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+      "bytes": 5650,
+      "sha256": "264b436e118486e017ebabd724329291f7e09644b8eee7ed1f59ddb819943c9b",
+      "content_type": "text/markdown;charset=utf-8",
+      "id": null
+    },
+    {
+      "order": 2,
+      "file": "02-4-proof-of-work.md",
+      "title": "4. Proof-of-Work",
+      "bytes": 5976,
+      "sha256": "dd60df6aff7f74e0af417e0519cf7ea48dd628dd60bd9b9fae8582edb6904025",
+      "content_type": "text/markdown;charset=utf-8",
+      "id": null
+    },
+    {
+      "order": 3,
+      "file": "03-8-simplified-payment-verification.md",
+      "title": "8. Simplified Payment Verification",
+      "bytes": 7360,
+      "sha256": "b0a1e754eb995bdcadbab422839201acdeff5a6ec1d189781efb691f68892df8",
+      "content_type": "text/markdown;charset=utf-8",
+      "id": null
+    },
+    {
+      "order": 4,
+      "file": "04-running-some-results-we-can-see-the-prob.md",
+      "title": "Running some results, we can see the probability drop off exponentially with z.",
+      "bytes": 2970,
+      "sha256": "dcc4760c2b76140f9327bdf033c26882dbe15132a987def77c69c661f3b7c07d",
+      "content_type": "text/markdown;charset=utf-8",
+      "id": null
+    }
+  ]
+}
